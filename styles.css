@@ -32,8 +32,7 @@ se le daran estilos )
 }
 
 body{
-    /* background-color: #000000; */
-    background-image: url(/multimedia/fondoA.jfif);
+    background-image: url(multimedia/fondoA.jfif);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -42,7 +41,18 @@ body{
     color: white;
 
 }
+.encabezado{
+    display: flex;
+    background-color: #e6d2a2;
+    height: 350px;
+    box-shadow: 10px 10px 100px 80px #2c271c;
+}
+.encabezado__icono{
 
+}
+.encabezado__logo{
+    
+}
 .contenedorPrincipal{
     background-color: #e6d2a2;
     max-width: 1600px;
@@ -193,7 +203,7 @@ body{
 .piePagina{
     height: 200px;
     margin: auto;
-    background-color: #494129 ;
+    background-color: #161101 ;
     box-shadow: 10px 10px 100px 80px #2c271c;
 }
 .piePagina__texto{
@@ -204,5 +214,6 @@ body{
     font-family: cursive;
     color: #e6d2a2;
 }
+
 
 
