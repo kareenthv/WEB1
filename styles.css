@@ -1,0 +1,208 @@
+/*
+BEM = Bloque Elemento Modificador
+se usa siempre clases no Id,
+Clase = aplicar estilos
+Id = aplicar funcionalidad(JavaScript)
+
+.bloque
+.bloque__elemento
+.bloque__elemento--modificador
+
+para definir las clases primero vamos de definir
+1. Tamaño, fuente
+2. Margenes
+3. Bordes
+4. lo que sea
+
+propone:
+1. No usar ID
+2. No usar etiquetas
+3. Que todo sea un key selector (Seleccionar justo el elemento al cual
+se le daran estilos )
+*/
+
+* {
+    box-sizing: border-box;
+    margin: 0px;
+}
+:root{
+    --toph: #5a8a3c;
+    --zuko: #c0392b;
+    --katara: #2980b9;
+}
+
+body{
+    /* background-color: #000000; */
+    background-image: url(/multimedia/fondoA.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    color: white;
+
+}
+
+.contenedorPrincipal{
+    background-color: #e6d2a2;
+    max-width: 1600px;
+    margin: auto;
+    border-radius: 100px;
+    box-shadow: 10px 10px 100px 80px #2c271c;
+}
+
+.gif{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 400px;
+}
+.gif__avatar{
+    height: 600px;
+    border: 20px double #9c7b57;
+    margin-top: 150px;
+    margin-bottom: 100px;
+    box-shadow: 10px 10px 50px 20px #625441;
+}
+.galeriaPersonajes{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px auto;
+    width: 900px;
+    gap: 20px;
+    height: 1000px;
+    
+}
+.galeriaPersonajes__texto{
+    text-align: center;
+    font-size: 35px;
+    font-family: cursive;
+    color: #625441;
+}
+.galeriaPersonajes__contenedor{
+    display: flex;
+    width: 900px;
+    height: 1000px;
+    border: 5px solid #9c7b57;
+    box-shadow: 10px 10px 50px 20px #48402a;
+}
+.galeriaPersonajes__contenedor img{
+    display: flex;
+    width: 0px;
+    flex-grow: 1;
+    object-fit: cover;
+    opacity: .8;
+    transition: .5s ease;
+    max-width: 100%;
+}
+.personajes{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:  50px;
+}
+
+.filaArriba{
+    margin-top: 100px;
+    justify-content: center;
+    display: flex;
+}
+.filaAbajo{
+    margin-bottom: 100px;
+    display: flex;
+    gap: 60px;
+}
+
+.personajes__personaje{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 8px;
+    border-radius: 25px;
+    box-shadow: 8px 8px 20px 12px #625441;
+}
+
+.personajes img{
+    height: 350px;
+    aspect-ratio: 1;
+    object-fit: contain;
+    filter: drop-shadow(10px 10px 5px #00000080);
+    transition: all 1s ease-in-out;
+}
+.personajes strong{
+    font-size: 2.5rem;
+    color: black;
+    text-align: center;
+    transition: all .25s ease-in-out;
+}
+
+.personajes__personaje--toph { background-color: var(--toph); }
+.personajes__personaje--zuko { background-color: var(--zuko); }
+.personajes__personaje--katara { background-color: var(--katara); }
+
+.galeriaPersonajes img:hover{
+    cursor: crosshair;
+    width: 300px;
+    opacity: 1;
+    filter: contrast(130%);
+}
+
+.personajes__personaje:hover {
+    background-color: #9c7b57;
+}
+
+.personajes:hover strong {
+    text-shadow: 2px 0px #fff, -2px 0px #fff,
+                 0px 2px #fff, 0px -2px #fff;
+}
+
+.personajes__personaje--toph:hover img {
+    transform: scale(1.2);
+    filter: drop-shadow(30px 30px 7px var(--toph));
+    rotate: 360deg;
+}
+.personajes__personaje--zuko:hover img {
+    transform: scale(1.2);
+    filter: drop-shadow(30px 30px 7px var(--zuko));
+    rotate: 360deg;
+}
+.personajes__personaje--katara:hover img {
+    transform: scale(1.2);
+    filter: drop-shadow(30px 30px 7px var(--katara));
+    rotate: 360deg;
+}
+
+.personajes__personaje--toph:hover strong { transform: scale(1.2); color: var(--toph); }
+.personajes__personaje--zuko:hover  strong { transform: scale(1.2); color: var(--zuko); }
+.personajes__personaje--katara:hover   strong { transform: scale(1.2); color: var(--katara); }
+
+/* COMBATE de geis oh si */
+.segundoContenedor{
+    margin: auto;
+    margin-top: 250px;
+    margin-bottom: 500px;
+    height: 2000px;
+    width: 3500px;
+    background-color: #e6d2a2;
+    border-radius: 100px;
+    box-shadow: 10px 10px 100px 80px #2c271c;
+}
+.piePagina{
+    height: 200px;
+    margin: auto;
+    background-color: #494129 ;
+    box-shadow: 10px 10px 100px 80px #2c271c;
+}
+.piePagina__texto{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 110px;
+    font-family: cursive;
+    color: #e6d2a2;
+}
+
+
